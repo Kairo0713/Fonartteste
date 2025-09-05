@@ -1,0 +1,297 @@
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin: 0 auto;
+    padding: 10px;
+}
+
+header ul {
+    margin: 100px;
+}
+
+header li {
+    display: inline-block;
+    margin-inline: 20px;
+    font-size: 28px;
+    color: aliceblue;
+}
+
+header li:hover{
+    color: rgb(238,66,46,255);
+}
+
+header li:hover{
+    color: rgb(238,66,46,255);
+}
+
+header {
+    height: 130px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 120, 131, 255);
+}
+
+header img  { 
+    width: 20%;
+}
+
+header article img{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    position: absolute;
+    margin-left: 15rem;
+    left: 12rem;
+    margin-top: -1.5rem;
+}
+
+header article :hover {
+    transform: scale(1.1);
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    inset-inline-end: center;
+    justify-content: center;
+
+}
+
+aside{
+    margin-top: 35rem;
+}
+
+h2 {
+    font-size: 40px;
+    margin-top: 1rem;
+    color: rgb(0, 120, 131, 255);
+}
+
+main article img{
+    width: 500px;
+    margin-top: 17rem;
+    margin-left: 300px;
+}
+
+.destaque{
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 120, 131, 255);
+    border: 2px solid rgb(238,66,46,255);
+}
+
+.destaque:hover{
+    color: rgb(238,66,46,255);
+} 
+
+.destaque:hover{
+    color: rgb(238,66,46,255);
+}
+
+aside button{
+    background-color: rgb(0, 120, 131, 255);
+    width: 150px;
+    margin-top: -5.5rem;
+    display: block;
+    text-decoration: none;
+    height: 60px;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+    margin-left: 38rem;
+    border-radius: 30px;
+    box-shadow: 2px 2px black;
+}
+
+aside a{
+    text-decoration: none;
+}
+
+span {
+    background-color:rgb(238,66,46,255) ;
+    border-radius: 30px;
+    color: rgb(255, 255, 255);
+    padding: 8px;
+
+}
+
+
+main .imgfon{
+    width: 100px;
+    height: 450px;
+    display: flex;
+    position: absolute;
+    margin-right: 100rem;
+    margin-top: 4rem;
+    z-index: -1;
+    opacity: 0.8;
+}
+
+nav{
+    background-color:rgb(0, 120, 131, 250) ;
+    height: 230px;
+    margin-top: 22rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    display: flex;
+}
+
+.card {
+    top: 8rem;
+    display: flex;
+    flex-direction: column; /* empilha img e h1 verticalmente */
+    align-items: center;     /* centraliza horizontalmente */
+    text-align: center;
+    margin: 2rem;
+    
+}
+
+.card img {
+    width: 400px; /* ajuste conforme necessário */
+    height: auto;
+    margin-top: -5rem;
+}
+
+.card h1 {
+    margin-top: 2rem; /* espaço entre imagem e texto */
+    font-size: 40px;
+}
+
+#sobre{
+    color: brown;
+    margin-top: 10rem;
+    background-color: white;
+    flex-direction: column;
+    display: flex;
+}
+
+#sobre h4{
+    font-size: 50px;
+    display: flex;
+    text-align: left;
+    color: rgb(0, 120, 131, 250);
+    left: 12.7rem;
+    position: absolute;
+    z-index: 1;
+
+}
+
+#sobre h3{
+    margin-top: 24rem;
+    font-size: 30px;
+    text-align: left;
+    color: black;
+    padding: 30px 200px;
+    position: absolute;
+
+}
+
+i a {
+    top: 49rem;
+    left: 110rem;
+    position: fixed;
+    display: flex;
+    width: 150px;
+    height: 100px;
+}
+
+
+#servicos {
+    margin-top: 20rem;
+    margin-left: 12rem;
+}
+
+#section {
+    max-width: 900px;
+    margin: auto;
+}
+
+#servicos h2 {
+    margin-bottom: 1rem;
+    font-size: 50px;
+}
+#servicos ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#servicos li {
+    background: #e7f5f2;
+    margin-bottom: 0.5rem;
+    font-size: 30px;
+    width: 1400px;
+    padding: 0.8rem;
+    border-left: 5px solid #5ec5b5;
+}
+
+
+/*rodape*/
+#footer-contato .container {
+    margin-left: 40rem;
+}
+#footer-contato {
+    margin-top: 14rem;
+    background-color: #007883; /* azul escuro profissional */
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#footer-contato h3 {
+    margin-bottom: 30px;
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#footer-contato p {
+    margin: 8px 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.redes-sociais {
+    margin-top: 30px;
+}
+
+.redes-sociais a {
+    margin: 0 10px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.redes-sociais a:hover {
+    transform: scale(1.1);
+}
+
+.redes-sociais img {
+    width: 60px;
+    height: 60px;
+}
+
+#termos{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 80px;
+    background-color: #ffffff; /* azul escuro profissional */
+}
+#termos h1{
+    font-size: 20px;
+}
+
+#termos h2 {
+    font-size: 20px;
+    color: #000000;
+}
+
+.img-footer img {
+    width: 700px;
+    position: absolute;
+    right: 66rem;
+    margin-top: -35rem;
+    height: 600px;
+}
